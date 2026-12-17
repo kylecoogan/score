@@ -1,0 +1,779 @@
+dialog.cutModal {
+  width: min(96vw, 1580px);
+  max-width: 100vw;
+  height: min(95dvh, 960px);
+  max-height: 100dvh;
+  overflow: hidden;
+  background: var(--barpaper);
+}
+.cutModal::backdrop {
+  background: #111a19a8;
+}
+.cutModal .modalInside {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+.cutModal .modalInside > header {
+  flex: none;
+  padding: 9px 18px;
+  gap: 16px;
+}
+.cutModal h2 {
+  font-size: 18px;
+  white-space: nowrap;
+}
+.cutFilm {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  flex: 1;
+  border-left: 1px solid var(--hair);
+  padding-left: 16px;
+}
+.cutFilm span,
+.cutJump span,
+.cutNext b {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cutFilm small {
+  margin-left: auto;
+  color: var(--muted);
+  font: 500 12px var(--mono);
+  white-space: nowrap;
+}
+.cutModal .modalInside > header > .grow {
+  display: none;
+}
+.animatic,
+.cutMain,
+.cutLeft,
+.cutDetails {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+}
+.animatic {
+  flex: 1;
+  grid-template-rows: minmax(0, 1fr) auto auto;
+}
+.cutMain {
+  grid-template-columns: minmax(0, 1fr) clamp(342px, 30%, 438px);
+}
+.cutLeft {
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+.cutScene {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 15px;
+  border-bottom: 1px solid var(--hair);
+  min-width: 0;
+}
+.cutScene b,
+.cutOrdinal,
+.cutNext small,
+.endCut {
+  font: 560 12px/1.4 var(--mono);
+  color: var(--teal);
+  letter-spacing: -0.02em;
+}
+.cutScene b {
+  white-space: nowrap;
+}
+.cutJump span {
+  font: 630 17px var(--display);
+  letter-spacing: -0.025em;
+}
+.cutScreen {
+  display: grid;
+  place-items: center;
+  container-type: size;
+  min-height: 0;
+  min-width: 0;
+  background: #131717;
+}
+.cutPicture {
+  position: relative;
+  width: min(100cqw, 177.77778cqh);
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+.cutPicture .mediaInner {
+  background: #131717;
+}
+.cutPicture .slateBlank {
+  background: var(--desk);
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  font-size: clamp(13px, 2.2cqw, 22px);
+}
+.cutLine {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-content: safe center;
+  align-items: baseline;
+  gap: 20px;
+  padding: 10px 22px;
+  background: var(--sheet);
+  border-top: 1px solid var(--hair);
+  height: 76px;
+  overflow: auto;
+}
+.cutLine strong,
+.cutSceneNote strong,
+.cutBeat strong {
+  font: 580 12px/1.4 var(--sans);
+  color: var(--teal);
+}
+.cutLine blockquote {
+  font:
+    italic bold 20px/1.35 Georgia,
+    serif;
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.cutDetails {
+  background: var(--barpaper);
+  border-left: 1px solid var(--hair);
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+.cutText {
+  padding: 20px 22px;
+  min-height: 0;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  scrollbar-width: thin;
+}
+.cutText:focus-visible,
+.cutLine:focus-visible {
+  outline: 2px solid #3279c7;
+  outline-offset: -3px;
+}
+.cutOrdinal {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.cutOrdinal span:last-child {
+  color: var(--muted);
+}
+.cutText h3 {
+  font: 670 26px/1.13 var(--display);
+  letter-spacing: -0.035em;
+  margin: 7px 0;
+}
+.cutBadges,
+.cutBadges span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.cutBadges {
+  flex-wrap: wrap;
+  gap: 5px 11px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.cutBadges span svg {
+  width: 14px;
+  height: 14px;
+}
+.cutBadges b {
+  color: var(--teal);
+  background: var(--fresh);
+  padding: 4px 7px;
+  border-radius: 5px;
+  font-weight: 620;
+}
+.cutBeat {
+  margin-top: 15px;
+  line-height: 1.45;
+  font-weight: 530;
+  white-space: pre-wrap;
+}
+.cutBeat strong {
+  display: block;
+  margin-bottom: 3px;
+}
+.cutSpecs {
+  border-block: 1px solid var(--hair);
+  padding: 13px 0;
+  margin: 15px 0;
+  display: grid;
+  gap: 11px;
+}
+.cutSpecs:empty {
+  display: none;
+}
+.cutSpecs > div {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 84px minmax(0, 1fr);
+}
+.cutSpecs dt {
+  color: var(--muted);
+  font: 510 12px/1.5 var(--sans);
+  display: flex;
+  align-items: start;
+  gap: 7px;
+  padding-top: 1px;
+}
+.cutSpecs svg {
+  width: 15px;
+  height: 15px;
+  margin-top: 1.5px;
+  flex: none;
+}
+.cutSpecs dd {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.43;
+  white-space: pre-wrap;
+}
+.cutSpecs small {
+  display: block;
+  color: var(--teal);
+  margin-top: 2px;
+  font: 500 11.5px var(--mono);
+}
+.cutSceneNote p {
+  font: 430 13px/1.45 var(--sans);
+  color: var(--muted);
+  margin-top: 3px;
+  white-space: pre-wrap;
+}
+.cutNext,
+.endCut {
+  border: 0;
+  border-top: 1px solid var(--hair);
+  padding: 12px 21px;
+  border-radius: 0;
+  text-align: left;
+  gap: 13px;
+  justify-content: flex-start;
+  min-width: 0;
+}
+.cutNext b {
+  display: block;
+  font: 630 15px var(--display);
+  margin-top: 4px;
+}
+.cutNext span:nth-child(2) {
+  min-width: 0;
+}
+.cutNext > svg {
+  margin-left: auto;
+}
+.cutThumb {
+  width: 79px;
+  aspect-ratio: 16/9;
+  display: block;
+  overflow: hidden;
+  flex: none;
+  border-radius: 4px;
+}
+.cutControls {
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid var(--hair);
+  background: var(--sheet);
+  min-width: 0;
+}
+
+.cutControls time {
+  font: 500 13px var(--mono);
+}
+
+.cutScene {
+  justify-content: space-between;
+}
+.cutJump {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  border-radius: 5px;
+  min-height: 34px;
+  padding: 3px 6px;
+}
+.cutJump:hover {
+  background: var(--desk);
+}
+.cutJump:focus-within {
+  outline: 2px solid #3279c7;
+}
+.cutJump select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.cutJump svg {
+  flex: none;
+  color: var(--teal);
+}
+.cutFrames {
+  font: 500 12px var(--mono);
+  white-space: nowrap;
+  color: var(--muted);
+  margin-right: 6px;
+  display: grid;
+  gap: 4px;
+}
+.cutFrames i {
+  height: 2px;
+  background: var(--hair);
+}
+.cutFrames i::after {
+  content: '';
+  display: block;
+  height: 100%;
+  background: var(--teal);
+  transform: scaleX(var(--shot-progress));
+  transform-origin: left;
+}
+.cutLine .muted {
+  font-style: italic;
+}
+.cutNext .cutThumb {
+  display: grid;
+  place-items: center;
+  background: var(--desk);
+  color: var(--muted);
+}
+.cutArc {
+  height: 24px;
+  width: 92px;
+  color: var(--teal);
+  flex: none;
+}
+.cutControls time {
+  white-space: nowrap;
+  color: var(--ink);
+  letter-spacing: -0.03em;
+}
+.cutControls time span,
+.cutSwitches small {
+  color: var(--muted);
+}
+.cutDeck,
+.cutSwitches,
+.cutShots {
+  display: flex;
+  align-items: center;
+}
+.cutDeck {
+  gap: 2px;
+}
+.cutDeck .primary {
+  min-width: 86px;
+}
+.cutSwitches {
+  gap: 4px;
+}
+.cutSwitches small {
+  padding-inline: 8px;
+}
+.cutSpeaker {
+  min-width: 79px;
+}
+.cutScrub {
+  position: relative;
+  display: grid;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  height: 32px;
+  margin-inline: 10px;
+}
+.cutScrub input {
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+  background: transparent;
+}
+.cutScrub input::-webkit-slider-thumb {
+  appearance: none;
+  width: 13px;
+  height: 20px;
+  border: 2px solid white;
+  background: var(--mark);
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px #75230b80;
+}
+.cutRuler {
+  display: flex;
+  gap: 2px;
+  height: 9px;
+  overflow: hidden;
+  border-radius: 3px;
+}
+.cutRuler i {
+  background: #c6ceca;
+}
+.cutRuler .on {
+  background: var(--teal);
+}
+.cutShots {
+  border-top: 1px solid var(--hair);
+  padding: 8px 15px;
+  gap: 8px;
+  overflow: auto;
+  min-width: 0;
+  scrollbar-width: thin;
+}
+.cutShots button {
+  text-align: left;
+  min-width: 142px;
+  flex: 1;
+  max-width: 390px;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 5px;
+}
+.cutShots button[aria-current] {
+  border: 1px solid var(--teal);
+  background: var(--fresh);
+  color: var(--teal);
+}
+.cutShots .cutThumb {
+  width: clamp(55px, 5.3vw, 90px);
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  background: var(--desk);
+}
+.cutClipName {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+.cutClipName small {
+  font: 500 11px var(--mono);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.cutClipName b {
+  font: 600 14px var(--display);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cutNext small {
+  white-space: nowrap;
+}
+
+.animatic,
+.cutDetails,
+.cutLeft {
+  grid-template-columns: minmax(0, 1fr);
+}
+.cutText,
+.cutLine,
+.cutShots {
+  overscroll-behavior: contain;
+}
+.cutLine blockquote,
+.cutBadges > * {
+  min-width: 0;
+}
+@media (max-width: 920px), (max-height: 620px) {
+  dialog.cutModal {
+    width: 100vw;
+    height: 100dvh;
+    border: 0;
+    border-radius: 0;
+  }
+  .cutModal .modalInside > header {
+    padding: 4px 10px;
+    gap: 10px;
+  }
+  .cutModal h2 {
+    font-size: 16px;
+  }
+  .cutFilm {
+    gap: 10px;
+    padding-left: 10px;
+    font-size: 13px;
+  }
+  .cutMain {
+    grid-template-columns: minmax(0, 1fr) clamp(289px, 39%, 350px);
+  }
+  .cutScene {
+    padding: 3px 8px;
+    gap: 6px;
+  }
+  .cutJump {
+    gap: 6px;
+    padding: 3px;
+    min-height: 31px;
+  }
+  .cutJump span {
+    font-size: 15px;
+  }
+  .cutJump b,
+  .cutFrames,
+  .cutOrdinal {
+    font-size: 11px;
+  }
+  .cutText {
+    padding: 12px 15px;
+  }
+  .cutText h3 {
+    margin: 4px 0;
+    font-size: 22px;
+  }
+  .cutBadges {
+    gap: 4px 9px;
+  }
+  .cutArc {
+    width: 70px;
+  }
+  .cutBeat {
+    margin-top: 9px;
+  }
+  .cutSpecs {
+    margin: 10px 0;
+    padding: 10px 0;
+    gap: 7px;
+  }
+  .cutSpecs > div {
+    grid-template-columns: 76px minmax(0, 1fr);
+  }
+  .cutSpecs dt {
+    gap: 4px;
+  }
+  .cutLine {
+    padding: 6px 14px;
+    gap: 12px;
+    height: 59px;
+  }
+  .cutLine blockquote {
+    font-size: 16px;
+  }
+  .cutNext,
+  .endCut {
+    padding: 6px 14px;
+    gap: 10px;
+  }
+  .cutNext b {
+    margin-top: 0;
+    font-size: 14px;
+  }
+  .cutNext small {
+    font-size: 11px;
+  }
+  .cutNext .cutThumb {
+    width: 62px;
+  }
+  .cutControls {
+    padding: 6px 9px;
+    gap: 4px;
+  }
+  .cutShots {
+    gap: 6px;
+    padding: 5px 8px;
+  }
+  .cutShots button {
+    gap: 6px;
+    min-width: 142px;
+  }
+  .cutSpeaker {
+    min-width: 33px;
+    padding: 6px;
+  }
+  .cutSpeaker span {
+    display: none;
+  }
+}
+@media (max-width: 780px) and (min-height: 521px), (max-width: 520px) {
+  .cutMain {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: min(calc(56.25vw + 97px), 45dvh) minmax(0, 1fr);
+  }
+  .cutDetails {
+    border-left: 0;
+    border-top: 1px solid var(--hair);
+  }
+  .cutJump > svg:first-child {
+    display: none;
+  }
+  .cutFrames {
+    margin-right: 1px;
+  }
+  .cutScene {
+    gap: 3px;
+  }
+  .cutControls {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-rows: 30px 38px;
+    gap: 0 8px;
+    padding: 1px 10px 5px;
+  }
+  .cutControls time {
+    font-size: 12px;
+    grid-area: 1/1;
+  }
+  .cutScrub {
+    grid-area: 1/2/2/-1;
+    margin: 0 4px;
+    height: 26px;
+  }
+  .cutDeck {
+    grid-area: 2/1/3/3;
+  }
+  .cutSwitches {
+    grid-area: 2/3;
+    justify-self: end;
+  }
+  .cutDeck .primary {
+    min-width: 79px;
+    padding: 7px;
+  }
+  .cutSwitches small {
+    padding-inline: 4px;
+  }
+  .cutShots .cutThumb {
+    width: 50px;
+  }
+  .cutShots button {
+    min-width: 145px;
+  }
+  .cutClipName b {
+    font-size: 13px;
+  }
+}
+@media (max-width: 370px) {
+  .cutDeck,
+  .cutSwitches {
+    gap: 0;
+  }
+  .cutDeck .primary {
+    min-width: 70px;
+    padding: 5px;
+  }
+  .cutControls {
+    padding-inline: 6px;
+    column-gap: 3px;
+  }
+  .cutFilm small,
+  .cutJump b {
+    font-size: 10px;
+  }
+  .cutJump span {
+    font-size: 13px;
+  }
+  .cutFrames {
+    font-size: 10px;
+  }
+  .cutLine blockquote {
+    font-size: 15px;
+  }
+}
+@media (max-height: 520px) and (min-width: 521px) {
+  .cutMain {
+    grid-template-columns: minmax(0, 1fr) clamp(228px, 38%, 330px);
+  }
+  .cutModal .modalInside > header {
+    padding-block: 0;
+  }
+  .cutScene {
+    padding: 0 6px;
+  }
+  .cutJump > svg:first-child {
+    display: none;
+  }
+  .cutLine {
+    padding: 5px 10px;
+    height: 49px;
+  }
+  .cutLine blockquote {
+    font-size: 14px;
+  }
+  .cutControls {
+    padding: 3px 8px;
+  }
+  .cutControls time {
+    font-size: 11px;
+  }
+  .cutShots {
+    padding-block: 3px;
+  }
+  .cutShots button {
+    padding: 2px 4px;
+    min-width: 135px;
+  }
+  .cutShots .cutThumb {
+    width: 42px;
+  }
+  .cutNext {
+    padding: 4px 10px;
+    gap: 7px;
+  }
+  .cutNext .cutThumb {
+    width: 55px;
+  }
+  .cutText {
+    padding: 10px;
+  }
+  .cutArc {
+    width: 52px;
+  }
+}
+
+.cutSceneNote + .cutSceneNote {
+  margin-top: 15px;
+}
+.cutSceneNote summary {
+  cursor: pointer;
+  color: var(--teal);
+  font: 570 12px/1.5 var(--sans);
+  padding-block: 4px;
+}
+.cutRef,
+.cutNote {
+  margin-top: 9px;
+  font-size: 13px;
+}
+.cutRef {
+  display: grid;
+  grid-template-columns: 25% minmax(0, 1fr);
+  gap: 12px;
+}
+.cutRef img {
+  width: 100%;
+  max-height: 82px;
+  object-fit: contain;
+  background: var(--sheet);
+  border: 1px solid var(--hair);
+  border-radius: 5px;
+}
+.cutRef b,
+.cutNote b {
+  font-weight: 600;
+}
+.cutNote {
+  padding-left: 11px;
+  border-left: 2px solid var(--teal);
+}
+.cutNote .cutAnswer {
+  color: var(--teal);
+}

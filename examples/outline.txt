@@ -1,0 +1,5 @@
+# First sight
+A detail | What changed?
+# Reveal
+The action | Watch the line move.
+The result | There it is.

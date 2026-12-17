@@ -1,0 +1,54 @@
+# Dependencies, bundles and test output
+node_modules/
+dist/
+checks/
+coverage/
+playwright-report/
+test-results/
+.cache/
+.vite/
+*.log
+*.tgz
+*.zip
+
+# Local configuration and credentials
+.env
+.env.*
+.npmrc
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.token
+*.kdbx
+.ssh/
+.aws/
+.codex/
+.claude/
+.agents/
+AGENTS.md
+CLAUDE.md
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# User libraries, captures and exported boards
+Score Projects/
+*.sqlite*
+*.db
+*.db-*
+media/
+recordings/
+exports/
+projects/
+*.score.json
+!/examples/Dawn-Chorus.score.json
+*.mp4
+*.wav
+*.mov
+*.m4a
+*.mp3
+*.webm
+*.ogg

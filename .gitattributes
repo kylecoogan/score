@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.woff2 binary
+examples/Dawn-Chorus.score.json -text -diff linguist-generated=true
